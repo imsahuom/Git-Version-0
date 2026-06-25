@@ -1,0 +1,9 @@
+# Compiled Binaries
+recommendation_engine
+
+# Object Files
+*.o
+
+# OS specific files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,154 @@
+================================================================================
+                 GRAPH-BASED USER RECOMMENDATION REPORT                         
+================================================================================
+Graph Scale: 1002 users, 6001 friendships.
+Build performance: Compiled in 2.828 ms.
+================================================================================
+
+--------------------------------------------------------------------------------
+RECOMMENDATION FOR USER: User_0
+--------------------------------------------------------------------------------
+Profile Metrics:
+  * Friend Count: 8
+  * Degree Centrality: 0.80%
+
+Recommended Connections (Top 5):
+  1. User_35 (Score: 4 mutual friends)
+     * Mutual friends: User_4, User_83, User_47, User_81
+     * Connection Path: User_0 -> User_4 -> User_35
+
+  2. User_44 (Score: 2 mutual friends)
+     * Mutual friends: User_91, User_4
+     * Connection Path: User_0 -> User_91 -> User_44
+
+  3. User_49 (Score: 2 mutual friends)
+     * Mutual friends: User_4, User_47
+     * Connection Path: User_0 -> User_4 -> User_49
+
+  4. User_56 (Score: 2 mutual friends)
+     * Mutual friends: User_91, User_83
+     * Connection Path: User_0 -> User_91 -> User_56
+
+  5. User_74 (Score: 2 mutual friends)
+     * Mutual friends: User_17, User_83
+     * Connection Path: User_0 -> User_17 -> User_74
+
+
+--------------------------------------------------------------------------------
+RECOMMENDATION FOR USER: User_123
+--------------------------------------------------------------------------------
+Profile Metrics:
+  * Friend Count: 14
+  * Degree Centrality: 1.40%
+
+Recommended Connections (Top 5):
+  1. User_126 (Score: 4 mutual friends)
+     * Mutual friends: User_197, User_113, User_160, User_133
+     * Connection Path: User_123 -> User_197 -> User_126
+
+  2. User_107 (Score: 3 mutual friends)
+     * Mutual friends: User_157, User_197, User_111
+     * Connection Path: User_123 -> User_157 -> User_107
+
+  3. User_114 (Score: 3 mutual friends)
+     * Mutual friends: User_100, User_111, User_160
+     * Connection Path: User_123 -> User_100 -> User_114
+
+  4. User_136 (Score: 3 mutual friends)
+     * Mutual friends: User_157, User_113, User_133
+     * Connection Path: User_123 -> User_157 -> User_136
+
+  5. User_143 (Score: 3 mutual friends)
+     * Mutual friends: User_152, User_197, User_160
+     * Connection Path: User_123 -> User_152 -> User_143
+
+
+--------------------------------------------------------------------------------
+RECOMMENDATION FOR USER: User_OneFriend
+--------------------------------------------------------------------------------
+Profile Metrics:
+  * Friend Count: 1
+  * Degree Centrality: 0.10%
+
+Recommended Connections (Top 5):
+  1. User_17 (Score: 1 mutual friends)
+     * Mutual friends: User_0
+     * Connection Path: User_OneFriend -> User_0 -> User_17
+
+  2. User_4 (Score: 1 mutual friends)
+     * Mutual friends: User_0
+     * Connection Path: User_OneFriend -> User_0 -> User_4
+
+  3. User_47 (Score: 1 mutual friends)
+     * Mutual friends: User_0
+     * Connection Path: User_OneFriend -> User_0 -> User_47
+
+  4. User_593 (Score: 1 mutual friends)
+     * Mutual friends: User_0
+     * Connection Path: User_OneFriend -> User_0 -> User_593
+
+  5. User_81 (Score: 1 mutual friends)
+     * Mutual friends: User_0
+     * Connection Path: User_OneFriend -> User_0 -> User_81
+
+
+--------------------------------------------------------------------------------
+RECOMMENDATION FOR USER: User_Isolated
+--------------------------------------------------------------------------------
+Profile Metrics:
+  * Friend Count: 0
+  * Degree Centrality: 0.00%
+
+Recommended Connections (Top 5):
+  1. User_868 (Score: 0 mutual friends) [Global Popularity Fallback]
+     * Connection Path: (No path available - users are in disconnected components)
+
+  2. User_665 (Score: 0 mutual friends) [Global Popularity Fallback]
+     * Connection Path: (No path available - users are in disconnected components)
+
+  3. User_864 (Score: 0 mutual friends) [Global Popularity Fallback]
+     * Connection Path: (No path available - users are in disconnected components)
+
+  4. User_10 (Score: 0 mutual friends) [Global Popularity Fallback]
+     * Connection Path: (No path available - users are in disconnected components)
+
+  5. User_584 (Score: 0 mutual friends) [Global Popularity Fallback]
+     * Connection Path: (No path available - users are in disconnected components)
+
+
+--------------------------------------------------------------------------------
+RECOMMENDATION FOR USER: User_500
+--------------------------------------------------------------------------------
+Profile Metrics:
+  * Friend Count: 10
+  * Degree Centrality: 1.00%
+
+Recommended Connections (Top 5):
+  1. User_513 (Score: 4 mutual friends)
+     * Mutual friends: User_543, User_510, User_569, User_505
+     * Connection Path: User_500 -> User_543 -> User_513
+
+  2. User_515 (Score: 2 mutual friends)
+     * Mutual friends: User_562, User_502
+     * Connection Path: User_500 -> User_562 -> User_515
+
+  3. User_522 (Score: 2 mutual friends)
+     * Mutual friends: User_562, User_502
+     * Connection Path: User_500 -> User_562 -> User_522
+
+  4. User_545 (Score: 2 mutual friends)
+     * Mutual friends: User_562, User_510
+     * Connection Path: User_500 -> User_562 -> User_545
+
+  5. User_547 (Score: 2 mutual friends)
+     * Mutual friends: User_502, User_569
+     * Connection Path: User_500 -> User_502 -> User_547
+
+
+================================================================================
+                       PERFORMANCE BENCHMARK STATS                              
+================================================================================
+Total Queries Processed : 5
+Total Querying Time     : 0.238 ms
+Average Time Per Query  : 0.04765 ms
+================================================================================
